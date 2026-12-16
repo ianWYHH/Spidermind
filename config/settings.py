@@ -90,13 +90,13 @@ if HAS_PYDANTIC:
         # 数据库配置 - 生产环境2
         PROD_DB_111_USER: str = "root"
         PROD_DB_111_PASSWORD: str = "Wy99581428"
-        PROD_DB_111_HOST: str = "rm-bp1024v1uj11h6ysq7o.mysql.rds.aliyuncs.com"
+        PROD_DB_111_HOST: str = "rm-bp10.aliyuncs.com"
         PROD_DB_111_DATABASE: str = "headhunter_django_db"
         PROD_DB_111_PORT: int = 3306
         PROD_DB_111_CHARSET: str = "utf8mb4"
         
         # QWEN API配置
-        QWEN_API_KEY: str = "sk-151182825b3849ad88a9283b43ee11e4"
+        QWEN_API_KEY: str = "sk-"
         QWEN_BASE_URL: str = "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"
         QWEN_MODEL: str = "qwen-plus"
         QWEN_MAX_TOKENS: int = 1000

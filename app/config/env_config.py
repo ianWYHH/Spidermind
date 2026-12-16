@@ -225,7 +225,7 @@ def qwen_cfg() -> Dict[str, Any]:
         dict: QWEN 配置字典，包含所有必需字段
     """
     return {
-        "api_key": os.getenv('QWEN_API_KEY', 'sk-151182825b3849ad88a9283b43ee11e4'),
+        "api_key": os.getenv('QWEN_API_KEY', 'sk-'),
         "base_url": os.getenv('QWEN_BASE_URL', 'https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation'),
         "model": os.getenv('QWEN_MODEL', 'qwen-plus'),
         "max_tokens": int(os.getenv('QWEN_MAX_TOKENS', '1000')),
